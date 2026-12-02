@@ -1,0 +1,147 @@
+/* Home page: hero, stats, flow schematic, quiz module cards */
+.hero { padding-top: 56px; }
+.hero-grid { display: grid; gap: 48px; align-items: center; }
+@media (min-width: 1000px) {
+  .hero-grid { grid-template-columns: 55fr 45fr; gap: 64px; }
+}
+.eyebrow { color: var(--muted); }
+.hero-title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 46px;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  margin-top: 24px;
+  text-wrap: balance;
+}
+.hero-title em { font-style: italic; color: var(--verm); }
+.hero-title sup { font-size: 0.45em; vertical-align: 0.6em; }
+@media (min-width: 1000px) {
+  .hero-title { font-size: clamp(56px, 6.6vw, 80px); }
+}
+.hero-sub {
+  color: var(--muted);
+  font-size: 19px;
+  line-height: 1.6;
+  max-width: 56ch;
+  margin-top: 24px;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 56px;
+  border-top: 1px solid var(--ink);
+  padding-top: 24px;
+}
+.stat { padding: 0 16px; border-left: 1px solid var(--ink); }
+.stat:first-child { padding-left: 0; border-left: 0; }
+.stat-num {
+  display: block;
+  font-family: var(--serif);
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.stat-label { display: block; margin-top: 8px; color: var(--muted); font-size: 11px; }
+@media (max-width: 560px) {
+  .stats { grid-template-columns: 1fr 1fr; row-gap: 24px; }
+  .stat:nth-child(3) { padding-left: 0; border-left: 0; }
+  .stat-num { font-size: 36px; }
+}
+
+.hero-art { margin: 0; }
+.hero-art .dg { max-width: 520px; margin-inline: auto; }
+
+/* Flow schematic */
+.flow {
+  list-style: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr) 44px minmax(0, 1fr) 44px minmax(0, 1fr);
+  align-items: stretch;
+  margin-top: 48px;
+}
+.step {
+  background: var(--card);
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.step-num { color: var(--verm-text); }
+.step h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.05; letter-spacing: -0.01em; }
+.step p { color: var(--ink); font-size: 16px; }
+.flow-arrow { align-self: center; display: flex; justify-content: center; }
+.flow-arrow svg { width: 44px; height: 12px; }
+.flow-arrow--v { display: none; }
+.flow-note {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 68ch;
+}
+@media (max-width: 900px) {
+  .flow { grid-template-columns: minmax(0, 1fr); }
+  .flow-arrow { height: 40px; }
+  .flow-arrow svg { width: 12px; height: 40px; }
+  .flow-arrow--h { display: none; }
+  .flow-arrow--v { display: flex; }
+}
+
+/* Concept tools */
+.concept-tools { display: flex; gap: 24px; margin-top: 32px; flex-wrap: wrap; }
+.text-btn {
+  min-height: 44px;
+  padding: 0 4px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font: 500 15px/1 var(--sans);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+.text-btn:hover { color: var(--verm-text); }
+
+/* Quiz module cards */
+.mod-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 48px;
+}
+@media (min-width: 720px) {
+  .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.mod-card {
+  background: var(--card);
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.mod-card:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+.mod-card h3 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin-top: 16px;
+}
+.mod-meta { color: var(--muted); }
+.mod-status { color: var(--ink); font-size: 15px; margin-top: 8px; }
+.mod-card .btn { margin-top: 20px; align-self: flex-start; }
+.quiz-intro { color: var(--muted); max-width: 68ch; margin-top: 16px; }
+
+/* Footer blocks */
+.foot-links .foot-head { color: var(--muted); }

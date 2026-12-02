@@ -1,0 +1,209 @@
+BITTENSOR QUIZ: EXACT COPY
+All facts checked against the official Bittensor documentation (bittensor.com/docs), December 2026.
+
+PART A: THE 40 QUIZ QUESTIONS
+"(correct)" marks the right answer and is not shown on screen.
+
+MODULE 01 - Bittensor & subnets
+Q1 "What is Bittensor?" A "A blockchain that coordinates and pays for useful work done in subnets" (correct) / B "A single AI chatbot run by one company" / C "A cloud service for storing photos" / D "A sidechain that makes Bitcoin payments faster". Why: "Bittensor's chain, subtensor, records who takes part, measures who is doing good work and pays them in TAO. The work itself happens off-chain, inside subnets."
+Q2 "How often does the Bittensor chain produce a block?" A "Every second" / B "Every 12 seconds" (correct) / C "Every 10 minutes" / D "Once an hour". Why: "The subtensor chain produces one block every 12 seconds."
+Q3 "What is the maximum supply of TAO?" A "10.5 million" / B "100 million" / C "21 million" (correct) / D "There is no limit". Why: "TAO is capped at 21 million. 10.5 million was the issuance level that triggered the first halving."
+Q4 "How many rao are in 1 TAO?" A "1,000" / B "1,000,000" / C "21,000,000" / D "1,000,000,000" (correct). Why: "Rao is TAO's smallest unit: 1 TAO equals one billion rao."
+Q5 "What triggers a TAO halving?" A "Total issuance crossing a set threshold" (correct) / B "A fixed date every four years" / C "A vote by subnet owners" / D "The TAO price doubling". Why: "Halvings happen when total issuance crosses thresholds (10.5M, then 15.75M, and so on). Recycled TAO pushes them later, so they aren't tied to a calendar date."
+Q6 "What did the first TAO halving, in December 2025, change?" A "It burned half of all TAO in circulation" / B "It halved the number of subnets" / C "It cut emission from 1 TAO to 0.5 TAO per block" (correct) / D "It halved every wallet's balance". Why: "Emission dropped from 1 TAO per block (about 7,200 a day) to 0.5 TAO per block (about 3,600 a day). Nobody's balance changed."
+Q7 "What is a subnet?" A "A private chat group for validators" / B "An independent marketplace that rewards one kind of useful work" (correct) / C "A backup copy of the main chain" / D "A wallet that holds TAO". Why: "Each subnet is its own incentive market, identified by a number called its netuid."
+Q8 "Who decides what counts as good work on a subnet?" A "The miners, by majority vote" / B "The subnet's owner, through its incentive mechanism" (correct) / C "Every TAO holder, once per block" / D "Nobody; rewards are random". Why: "The subnet's owner, the coldkey that registered it, defines the incentive mechanism and sets the subnet's parameters."
+Q9 "What is netuid 0?" A "The newest subnet" / B "The public test network" / C "The subnet with the most miners" / D "The root network, where TAO is staked directly" (correct). Why: "Netuid 0 is the root network. It has no miners and no alpha token; it's where TAO is staked directly."
+Q10 "By default, how many participants (UIDs) can one subnet hold?" A "64" / B "128" / C "256" (correct) / D "1,024". Why: "A subnet holds at most 256 participants by default. When it's full, a new registration replaces the lowest-ranked participant whose immunity period is over."
+
+MODULE 02 - Miners & validators
+Q1 "What do miners do on a subnet?" A "Solve arbitrary puzzles, like Bitcoin miners" / B "Approve every transaction on the chain" / C "Produce whatever useful work their subnet asks for" (correct) / D "Write the subnet's rules". Why: "Miners produce what their subnet's mechanism asks for, such as AI inference, storage or predictions, and are paid by how well it scores."
+Q2 "What does a miner register on a subnet to take part?" A "Their seed phrase" / B "A hotkey" (correct) / C "An email address" / D "A validator permit". Why: "A participant registers a hotkey on the subnet, and that hotkey receives a UID."
+Q3 "Someone registers on a subnet that is already full. What happens?" A "The registration waits until next year" / B "The subnet splits in two" / C "The newest miner is removed" / D "The lowest-ranked participant past its immunity period is replaced" (correct). Why: "Registering on a full subnet evicts the lowest-ranked participant that is no longer protected by its immunity period."
+Q4 "Why does a newly registered participant get an immunity period?" A "So it can't be replaced before it has had time to compete" (correct) / B "So it pays no transaction fees" / C "So it can skip validation" / D "So it earns double rewards". Why: "A freshly registered participant is protected for an immunity period, then competes like everyone else."
+Q5 "What do validators do?" A "Produce the work the subnet asks for" / B "Create new subnets every tempo" / C "Store everyone's seed phrases" / D "Score miners by setting weights on chain" (correct). Why: "Validators judge miners. Their weights, counted by their stake, decide how rewards are shared."
+Q6 "Who gets a validator permit on a subnet?" A "Whoever registers first" / B "The participants with the most stake behind them" (correct) / C "Only the subnet owner" / D "The miners with the best scores". Why: "Validator permits go to the top participants by stake, recalculated every epoch."
+Q7 "By default, how many validator permits can one subnet have?" A "16" / B "64" / C "128" (correct) / D "256". Why: "By default a subnet allows up to 128 validators, chosen by stake."
+Q8 "Why does a validator's stake matter?" A "More stake makes its scores count for more in consensus" (correct) / B "Stake lets it create new TAO" / C "Stake decides which subnet it belongs to" / D "It doesn't; every validator counts the same". Why: "Yuma Consensus weighs each validator's scores by its stake."
+Q9 "By default, what share of a subnet's emissions goes to miners?" A "18%" / B "41%" (correct) / C "33%" / D "50%". Why: "The default split is 18% to the owner, 41% to miners and 41% to validators and their stakers. Owners can adjust it within limits, but miners always keep at least 33%."
+Q10 "How can a validator earn more by spotting good miners early?" A "The subnet owner pays it a bonus" / B "It can create extra alpha" / C "It builds bonds with those miners, which pay more once consensus catches up" (correct) / D "It can't; every validator earns the same". Why: "Validators who recognise good miners early build bonds, and earn more dividends when the rest of consensus catches up."
+
+MODULE 03 - Alpha & Yuma Consensus
+Q1 "What is alpha?" A "The first version of Bittensor" / B "Each subnet's own token, paired with TAO in a pool" (correct) / C "A type of hardware wallet" / D "A validator ranking". Why: "Every subnet has its own token, alpha, traded against TAO in that subnet's pool."
+Q2 "Which upgrade, launched in February 2025, gave every subnet its own token?" A "Dynamic TAO (dTAO)" (correct) / B "The first halving" / C "Yuma Consensus" / D "The root network". Why: "Dynamic TAO launched in February 2025 and introduced a separate alpha token for each subnet."
+Q3 "What happens when you stake TAO into a subnet?" A "It's burned forever" / B "It becomes alpha you can use on any subnet" / C "It's lent to a miner" / D "It's swapped for that subnet's alpha at the pool price" (correct). Why: "Staking into a subnet swaps TAO for that subnet's alpha, and unstaking swaps it back."
+Q4 "Is alpha from one subnet interchangeable with alpha from another?" A "Yes, all alpha is the same token" / B "No, each subnet's alpha is separate" (correct) / C "Only on the root network" / D "Only after a halving". Why: "Each subnet's alpha trades against TAO in its own pool. Alpha on one subnet is not worth alpha on another."
+Q5 "What is the maximum supply of each subnet's alpha?" A "1 million" / B "Unlimited" / C "21 million" (correct) / D "Whatever the owner chooses". Why: "Each subnet's alpha has its own 21 million cap and follows the same halving curve as TAO, counted from the subnet's launch."
+Q6 "By default, how often does a subnet pay out its emissions?" A "Every block" / B "Every 360 blocks, about 72 minutes" (correct) / C "Once a day" / D "Once a week". Why: "Emissions build up over each tempo and are paid when the epoch ends. The default tempo is 360 blocks, about 72 minutes."
+Q7 "What does Yuma Consensus do?" A "Picks a random winner each block" / B "Sets the price of TAO" / C "Approves new subnet owners" / D "Turns validators' weights, counted by stake, into each participant's share of rewards" (correct). Why: "At each epoch, Yuma Consensus combines every validator's weights, weighted by stake, into each participant's share of emissions."
+Q8 "A validator scores a miner far higher than the rest of the stake agrees with. What does Yuma Consensus do?" A "Doubles the miner's reward" / B "Removes the miner from the subnet" / C "Clips the score down to the consensus" (correct) / D "Asks the subnet owner to decide". Why: "Scores above the stake-weighted consensus are clipped, so one validator can't inflate a miner's rewards."
+Q9 "How is the consensus level for each miner worked out?" A "As a stake-weighted median of validators' weights" (correct) / B "As the highest score any validator gave" / C "As the average of the miners' own votes" / D "As the subnet owner's score alone". Why: "Consensus is the highest weight that, by default, about half of the active stake supports. Weights above it are clipped."
+Q10 "If no valid weights exist when an epoch ends, how are emissions shared?" A "They're burned" / B "They all go to the subnet owner" / C "They fall back to stake proportions" (correct) / D "They wait until the next halving". Why: "With no valid weights, emission falls back to stake proportions, so a subnet without consensus still pays its stakers."
+
+MODULE 04 - Staking & keys
+Q1 "What do you earn by staking TAO to a validator?" A "A fixed, guaranteed return" / B "A share of its dividends, minus its take" (correct) / C "Ownership of the subnet" / D "A validator permit of your own". Why: "Delegated stake earns a share of the validator's dividends after its take. Rewards vary and are never guaranteed."
+Q2 "What is a validator's take?" A "The fee it keeps before paying its stakers" (correct) / B "The TAO it burns each block" / C "Its share of the owner's cut" / D "A penalty for bad scores". Why: "The validator's take is deducted before its delegators are paid."
+Q3 "Where can you stake TAO directly, without swapping it into alpha?" A "On any exchange" / B "On the public testnet" / C "On the root network, netuid 0" (correct) / D "On a miner's hotkey". Why: "Netuid 0 is the root network, the pool where TAO is staked directly. Root stake also earns a share of each subnet's dividends."
+Q4 "Which key signs transfers and staking?" A "Your coldkey" (correct) / B "Your hotkey" / C "Either one" / D "Neither; they don't need signing". Why: "Transfers and staking are signed with the coldkey. Weights and serving are signed with the hotkey."
+Q5 "Which key signs a validator's weights?" A "The coldkey" / B "The hotkey" (correct) / C "The seed phrase" / D "The subnet owner's key". Why: "The hotkey is your working identity on a subnet. It signs weights and serving."
+Q6 "What can someone do with your leaked hotkey?" A "Drain all your TAO" / B "Recover your seed phrase" / C "Nothing at all" / D "Submit bad weights and damage that UID's reputation, but not move your TAO" (correct). Why: "A leaked hotkey can't move TAO, but it can submit garbage weights and burn the reputation of its UID."
+Q7 "How many hotkeys can one wallet (coldkey) have?" A "Exactly one" / B "Two" / C "Many" (correct) / D "None". Why: "One coldkey can have many hotkeys."
+Q8 "You lose your seed phrase. Who can recover your wallet?" A "The Bittensor team" / B "Nobody" (correct) / C "Your validator" / D "Any exchange". Why: "The seed phrase is the only way to recover a wallet. If it's lost, nobody can recover the funds."
+Q9 "Someone DMs you offering support and asks for your seed phrase. What should you do?" A "Send it; they're helping" / B "Send only half of it" / C "Never share it: nobody legitimate asks for it" (correct) / D "Send it as a hex code instead". Why: "Nobody legitimate asks for a seed phrase or its hex form. Unsolicited support DMs are scams."
+Q10 "What does every Bittensor SS58 address start with?" A "0x" / B "bc1" / C "T" / D "5" (correct). Why: "Every Bittensor SS58 address starts with 5. Transfers can't be undone, so check the whole address, not just its ends."
+
+PART B: THE 8 CONCEPT PAGES
+
+PAGE learn-tao.html
+Label "CONCEPT 01 OF 08" · eyebrow "CONCEPT 01 · CURRENCY" · title "TAO" · page title "TAO · Bittensor Quiz"
+Standfirst: "TAO is the native token of the Bittensor blockchain. It pays for activity on the network, and it's what the network creates, block by block, to reward useful work."
+H2 "What TAO is for"
+- "Paying for activity: transaction fees and registrations are paid in TAO (some fees can be paid in a subnet's alpha)."
+- "Rewarding work: every block, the chain creates new TAO and shares it among subnets, where it ends up with the owners, miners, validators and stakers who earned it."
+- "Staking: holders can stake TAO with validators, directly on the root network or inside a subnet."
+H2 "A fixed supply"
+"TAO's maximum supply is 21 million. Total issuance counts all the TAO created so far that hasn't been recycled. Recycled TAO, such as registration costs and many fees, is taken out of issuance and can be created again later. Burned TAO is different: it stays counted in issuance forever."
+H2 "Halvings"
+"New TAO is created with every block, and a block comes every 12 seconds. The amount per block halves each time total issuance crosses the midpoint of the supply that's left: first at 10.5 million, then 15.75 million, then 18.375 million, and so on. Because recycling lowers issuance, halvings aren't tied to calendar dates. The first halving came in December 2025 and cut emission from 1 TAO per block (about 7,200 a day) to 0.5 TAO per block (about 3,600 a day). At 15.75 million issued, it halves again to 0.25 TAO per block (about 1,800 a day)."
+INFOGRAPHIC "Halving staircase": a step chart. Horizontal axis "TOTAL ISSUANCE" with ticks 0, 10.5M, 15.75M, 18.375M, 21M. Vertical axis "TAO PER BLOCK" with steps 1, 0.5, 0.25, 0.125. A vermilion dot on the 0.5 step labelled "NOW: 0.5 TAO PER BLOCK (SINCE DEC 2025)". Caption: "Emission halves at issuance thresholds, not on fixed dates."
+H2 "Small units"
+"TAO divides into rao: 1 TAO is 1,000,000,000 rao, so even tiny amounts can be counted exactly."
+Key facts: "Max supply: 21,000,000 TAO" / "One block every 12 seconds" / "1 TAO = 1,000,000,000 rao" / "Since Dec 2025: 0.5 TAO per block" / "Next halving at 15.75M issued"
+Test yourself: "Module 01: Bittensor & subnets" → module-1.html
+Source: https://www.bittensor.com/docs/concepts/emissions
+
+PAGE learn-subnets.html
+Label "CONCEPT 02 OF 08" · eyebrow "CONCEPT 02 · MARKETS" · title "Subnets" · page title "Subnets · Bittensor Quiz"
+Standfirst: "Subnets are where the work on Bittensor actually happens. Each one is an independent marketplace with its own task, its own participants and its own token."
+H2 "What a subnet is made of"
+"Every subnet has a number, its netuid, and four parts: an owner, the coldkey that registered it, who decides what counts as good work and sets the subnet's parameters; miners, who produce that work; validators, who score the miners; and a pool that pairs TAO with the subnet's own token, alpha."
+INFOGRAPHIC "Anatomy of a subnet": a large circle labelled "SUBNET (NETUID)". At its top, a small node "OWNER: SETS THE TASK". Inside, a row of 3 filled nodes labelled "VALIDATORS" with thin arrows labelled "WEIGHTS" pointing to a row of 6 hollow nodes labelled "MINERS". Beside the circle, a small box "POOL: TAO ⇄ ALPHA" joined by a line. Small mono note "256 SLOTS BY DEFAULT". Caption: "Every subnet has an owner, miners, validators and a pool."
+H2 "What subnets do"
+"Each subnet rewards one kind of useful work, defined by its owner, such as AI inference, storage or predictions. The work happens off the chain; the chain records who takes part, measures who is doing good work and pays them."
+H2 "Room for 256"
+"By default a subnet has 256 slots, called UIDs. It can be set lower, but never below 64. Joining costs a registration fee in TAO, which is recycled. When a subnet is full, a new registration replaces the lowest-ranked participant whose immunity period has ended. Newcomers are protected for that immunity period, then compete like everyone else."
+H2 "How rewards flow inside a subnet"
+"Each subnet runs on a cycle called a tempo: 360 blocks, about 72 minutes, by default. Rewards build up during the tempo and are paid at its end, when Yuma Consensus turns validators' scores into each participant's share. By default the split is 18% to the owner, 41% to miners and 41% to validators and their stakers. Owners can change it within limits the chain enforces."
+INFOGRAPHIC "The default split": one horizontal bar divided 18 / 41 / 41, labelled "OWNER 18%", "MINERS 41%", "VALIDATORS & STAKERS 41%"; the owner segment in vermilion, the others in ink outline. Caption: "Owners can adjust the split within limits."
+H2 "How much each subnet earns"
+"Every block, the chain shares its new TAO among subnets. As of December 2026, each subnet's share is based mainly on a smoothed, moving-average price of its alpha token, with some adjustments. These rules have changed several times since 2025, so check the official docs for the current version."
+H2 "The root network"
+"Netuid 0 is special. It has no miners and no alpha token: it's where TAO is staked directly, and that stake counts towards validators' weight on every subnet."
+H2 "Live subnet data"
+"Which subnets are largest changes all the time, so this guide doesn't rank them. Block explorers such as taostats.io list every subnet with its live emissions, prices and participants."
+Key facts: "Netuid 0 is the root network" / "256 UIDs by default, never below 64" / "Tempo: 360 blocks, about 72 minutes" / "Default split: 18 / 41 / 41"
+Test yourself: "Module 01: Bittensor & subnets" → module-1.html
+Source: https://www.bittensor.com/docs/concepts/network
+
+PAGE learn-miners.html
+Label "CONCEPT 03 OF 08" · eyebrow "CONCEPT 03 · WORKERS" · title "Miners" · page title "Miners · Bittensor Quiz"
+Standfirst: "Miners are the participants who do the work a subnet asks for. The better their work scores, the bigger their share of the subnet's rewards."
+H2 "Getting a slot"
+"A miner registers a hotkey on a subnet and receives a UID, one of the subnet's slots. Registration costs TAO, which is recycled, and is signed with the miner's coldkey. From then on, the hotkey is the miner's working identity on that subnet."
+H2 "Doing the work"
+"What a miner produces depends entirely on the subnet: the owner's incentive mechanism defines it, for example AI inference, storage or predictions. Unlike Bitcoin mining, nobody is paid for solving arbitrary puzzles. Miners are paid for useful output that validators score well."
+INFOGRAPHIC "The miner loop": four nodes on a circle joined by thin arrows: "1 REGISTER A HOTKEY" → "2 DO THE WORK" → "3 VALIDATORS SCORE IT" → "4 PAID EACH TEMPO" → back to 2. A small vermilion dot on node 4. Caption: "Register once, then earn every tempo you score well."
+H2 "Getting scored and paid"
+"Validators score miners by setting weights. At the end of each tempo, Yuma Consensus combines those weights into each miner's incentive: its share of the miner emissions. By default miners receive 41% of a subnet's emissions, and never less than 33%, whatever the owner sets. Payouts go to whoever holds the UID when the tempo ends, so a miner removed mid-tempo gets nothing for that partial tempo."
+H2 "Keeping the slot"
+"Slots are limited. Once a newcomer's immunity period ends, it competes like everyone else. If the subnet is full, the next registration replaces the lowest-ranked participant, and the emissions each participant earns decide that order."
+H2 "Keeping keys safe"
+"Mining servers run subnet code right next to the miner's hotkey. A leaked hotkey can't move TAO, but it can damage the UID's reputation, so the coldkey never belongs on a mining server."
+Key facts: "A miner registers a hotkey and gets a UID" / "Paid each tempo, 360 blocks by default" / "Default miner share: 41%, minimum 33%" / "When full, the lowest-ranked non-immune participant is replaced"
+Test yourself: "Module 02: Miners & validators" → module-2.html
+Source: https://www.bittensor.com/docs/concepts/network
+
+PAGE learn-validators.html
+Label "CONCEPT 04 OF 08" · eyebrow "CONCEPT 04 · JUDGES" · title "Validators" · page title "Validators · Bittensor Quiz"
+Standfirst: "Validators are a subnet's judges. They test miners and record scores on chain, and the stake behind them decides how much their judgement counts."
+H2 "Earning a permit"
+"Only a limited number of participants can validate: by default the top 128 by stake weight on each subnet. Permits are recalculated every tempo, so a validator that loses stake can lose its permit. Stake weight counts the alpha staked on that subnet plus root TAO stake, scaled by a network-wide weighting set by governance."
+INFOGRAPHIC "From stake to say": on the left, five small hollow nodes labelled "STAKERS" with arrows into one filled node labelled "VALIDATOR" with a small badge "PERMIT"; from the validator, three lines of different thickness run to three hollow nodes labelled "MINERS", the thickest labelled "WEIGHTS". Caption: "More stake behind a validator means its weights count for more."
+H2 "Setting weights"
+"A validator scores miners by setting weights on chain, signed with its hotkey. Weights a validator gives itself are ignored, except the subnet owner's, and each validator's weights are scaled so only the proportions matter. A validator that hasn't updated its weights within the activity cutoff, 5,000 blocks or about 17 hours by default, is treated as inactive."
+H2 "Bonds and dividends"
+"Validators earn dividends through bonds: a running record of the miners they backed. Bonds build up over time, so a validator that spots good miners early earns more when the rest of consensus catches up. By default validators and their stakers share 41% of a subnet's emissions, and owners can't set that share above 50%."
+H2 "Stakers and take"
+"Most stake behind a validator comes from delegators. The validator keeps a fee, called its take, and shares the rest of its dividends among its stakers."
+Key facts: "Up to 128 validators per subnet by default" / "Weights are signed with the hotkey" / "Inactive after 5,000 blocks without new weights" / "Default share: 41% for validators and stakers"
+Test yourself: "Module 02: Miners & validators" → module-2.html
+Source: https://www.bittensor.com/docs/concepts/emissions
+
+PAGE learn-yuma-consensus.html
+Label "CONCEPT 05 OF 08" · eyebrow "CONCEPT 05 · AGREEMENT" · title "Yuma Consensus" · page title "Yuma Consensus · Bittensor Quiz"
+Standfirst: "Yuma Consensus is the rulebook that turns many validators' opinions into one fair payout. It rewards agreement and stops any single validator from tipping the scales."
+H2 "When it runs"
+"At the end of every tempo, the chain takes all the validators' weights for that subnet and resolves them into each participant's share of the emissions."
+H2 "Step 1: weigh the judges"
+"Each validator's weights count in proportion to its stake weight. Weights from validators without a permit, or from inactive validators, are left out."
+H2 "Step 2: find the consensus"
+"For each miner, the chain finds the stake-weighted median: the highest score that, by default, about half of the active stake supports."
+H2 "Step 3: clip the outliers"
+"Any weight above that consensus level is cut down to it. A validator that scores one miner far higher than everyone else gains that miner nothing."
+INFOGRAPHIC "Clipping in action": a bar chart for one miner with five vertical bars labelled "V1" to "V5" at different heights, bar widths showing each validator's stake. A horizontal vermilion line across the chart labelled "CONSENSUS (STAKE-WEIGHTED MEDIAN)". The part of the tallest bar above the line is drawn dashed and labelled "CLIPPED". Caption: "Scores above what most of the stake supports don't count."
+H2 "Step 4: pay out"
+"Each miner's clipped scores, weighted by stake, become its incentive: its share of the miner emissions. Validators earn dividends from their bonds with the miners they scored. If no valid weights exist at all, emission falls back to stake proportions, so the subnet still pays its stakers."
+H2 "Newer variants"
+"Subnet owners can switch on newer options, such as Yuma3 and liquid alpha, that change how bonds are calculated. The core idea stays the same: stake-weighted agreement, with outliers clipped."
+Key facts: "Runs once per tempo" / "Consensus = stake-weighted median" / "Weights above consensus are clipped" / "No valid weights: pays by stake"
+Test yourself: "Module 03: Alpha & Yuma Consensus" → module-3.html
+Source: https://www.bittensor.com/docs/concepts/emissions
+
+PAGE learn-alpha.html
+Label "CONCEPT 06 OF 08" · eyebrow "CONCEPT 06 · SUBNET TOKEN" · title "Alpha" · page title "Alpha · Bittensor Quiz"
+Standfirst: "Since the Dynamic TAO upgrade in February 2025, every subnet has its own token, called alpha. Alpha is how stake is held inside a subnet, and how the market signals what each subnet is worth."
+H2 "A pool for every subnet"
+"Each subnet has a liquidity pool with TAO on one side and its alpha on the other. The alpha price comes from the ratio between the two reserves. By default this liquidity belongs to the protocol: there are no user liquidity positions unless that feature is switched on for the subnet."
+INFOGRAPHIC "The pool": two tall rectangles side by side labelled "TAO RESERVE" and "ALPHA RESERVE". An arrow along the top labelled "STAKE: TAO IN, ALPHA OUT" and one along the bottom labelled "UNSTAKE: ALPHA IN, TAO OUT". A small mono note "PRICE ≈ TAO RESERVE ÷ ALPHA RESERVE (SIMPLIFIED)". Caption: "Staking and unstaking are swaps with the subnet's pool."
+H2 "Staking is swapping"
+"When you stake TAO into a subnet, the pool swaps it for that subnet's alpha at the current price, and unstaking swaps it back. Swaps can include fees and slippage, so it's worth checking a quote first. Because your stake is held as alpha, its value in TAO rises and falls with the alpha price."
+H2 "Not interchangeable"
+"Alpha on one subnet is a different token from alpha on another. Each has its own pool, its own price and its own 21 million cap."
+H2 "How new alpha is created"
+"Every block, a subnet creates up to 1 alpha for its participants (owner, miners, validators and stakers), paid out at the end of each tempo. It also adds alpha to its pool alongside the TAO it receives, in a way designed not to move the price. Alpha follows the same halving curve as TAO, counted from the subnet's launch."
+H2 "Why the price matters"
+"As of December 2026, each subnet's share of the network's new TAO is based mainly on a smoothed, moving-average price of its alpha. These rules have changed before, so check the official docs for the current version."
+Key facts: "Introduced in Feb 2025 with Dynamic TAO" / "One alpha token per subnet" / "Each has its own 21M cap" / "Up to 1 alpha per block for participants"
+Test yourself: "Module 03: Alpha & Yuma Consensus" → module-3.html
+Source: https://www.bittensor.com/docs/concepts/emissions
+
+PAGE learn-staking.html
+Label "CONCEPT 07 OF 08" · eyebrow "CONCEPT 07 · BACKING" · title "Staking" · page title "Staking · Bittensor Quiz"
+Standfirst: "Staking lets anyone take part in Bittensor without running a server. You put TAO behind a validator you trust and share in what it earns."
+H2 "Two ways to stake"
+"Root staking: you stake TAO on the root network, netuid 0. It stays TAO, counts towards your validator's weight on every subnet, and earns a share of each subnet's dividends. Subnet staking: you stake into one subnet. Your TAO is swapped for that subnet's alpha, so your stake's value in TAO moves with the alpha price."
+INFOGRAPHIC "Two paths for your TAO": a node "YOUR TAO" on the left splits into two paths. Upper path to a box "ROOT (NETUID 0): STAYS TAO"; lower path to a box "SUBNET POOL: BECOMES ALPHA". Both paths continue to a node "VALIDATOR", from which a vermilion arrow returns to "YOUR TAO" labelled "DIVIDENDS, MINUS TAKE". Caption: "Either way, your validator's dividends are shared with you after its take."
+H2 "What you earn"
+"Validators earn dividends from the subnets they validate. Your validator keeps its take, then shares the rest among its stakers according to their stake. Rewards depend on the validator's work and the subnet's emissions, and are never guaranteed."
+H2 "What your stake does"
+"Stake isn't just a deposit. It's what gives validators their permits and their weight in Yuma Consensus, so choosing a validator is also choosing whose judgement counts."
+H2 "Signing and costs"
+"Staking and unstaking are signed with your coldkey. Moving in and out of a subnet's alpha can include fees and slippage, so check a quote before large moves."
+H2 "Comparing validators"
+"Worth comparing: each validator's take, how consistently it sets weights (validators that stop updating become inactive), and which subnets it validates."
+Key facts: "Signed with your coldkey" / "Root stake stays TAO" / "Subnet stake is held as alpha" / "The validator's take comes off first"
+Test yourself: "Module 04: Staking & keys" → module-4.html
+Source: https://www.bittensor.com/docs/concepts/network
+
+PAGE learn-keys.html
+Label "CONCEPT 08 OF 08" · eyebrow "CONCEPT 08 · SECURITY" · title "Coldkey vs hotkey" · page title "Coldkey vs hotkey · Bittensor Quiz"
+Standfirst: "A Bittensor wallet has two kinds of key with very different jobs. Knowing which is which is the most important safety lesson on the network."
+H2 "The coldkey: your vault"
+"The coldkey holds your funds and signs financial operations: transfers, staking, registration and subnet ownership. It's encrypted on disk with a password. Keep it offline wherever you can."
+H2 "The hotkey: your work badge"
+"The hotkey is your working identity on subnets. It receives your UID when you register and signs weights and serving. It's meant to sit on a running machine, and its file is stored unencrypted, so anything on that machine could read it. A leaked hotkey can't move TAO, but it can submit bad weights and damage its UID's reputation. One coldkey can have many hotkeys."
+INFOGRAPHIC "One vault, many badges": at the top, a box "COLDKEY" with a small lock icon and the note "OFFLINE · CAN MOVE TAO". Beside it, a paper strip "SEED PHRASE · 12 WORDS" with a vermilion note "RECOVERS EVERYTHING". Three lines run down from the coldkey to three small boxes "HOTKEY", each labelled "SERVER · UID ON A SUBNET · CANNOT MOVE TAO". Caption: "One coldkey, many hotkeys, one seed phrase to protect above all."
+H2 "The seed phrase: the master copy"
+"Each key is created from a seed phrase, 12 words by default. The seed phrase is the only way to recover a wallet; a password only unlocks the key file on one machine. Lose the seed phrase and nobody can recover your funds. Leak it and anyone can drain them."
+H2 "Staying safe"
+- "Never type your seed phrase into chat apps, email or cloud documents."
+- "Nobody legitimate asks for your seed phrase or its hex form. Unsolicited support DMs are scams."
+- "Keep physical backups in more than one place. A hardware wallet signs transactions; it isn't a backup."
+- "Every Bittensor SS58 address starts with 5. Always send TAO to a coldkey address."
+- "Transfers can't be undone: read the whole address, use a saved address book, and send a small test first."
+- "Watch for address poisoning: tiny transfers from lookalike addresses meant to trick you into copying the wrong one."
+H2 "Why it matters"
+"In July 2024, a compromised release of the old bittensor Python package, version 6.12.2, stole coldkey material from machines that installed it, and the chain ran in safe mode from July 2 to July 12 while it was contained. Install software only from official channels."
+Key facts: "Coldkey signs transfers, staking and registration" / "Hotkey signs weights and serving" / "Hotkey files are unencrypted" / "Addresses start with 5" / "The seed phrase is the only recovery"
+Test yourself: "Module 04: Staking & keys" → module-4.html
+Source: https://www.bittensor.com/docs/concepts/wallets

@@ -1,0 +1,20 @@
+/* Shared line-drawing styles for every inline SVG on the site */
+.dg { width: 100%; height: auto; overflow: visible; }
+.dg .ln { fill: none; stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.dg .ln-thick { stroke-width: 1.5; }
+.dg .ln-v { stroke: var(--verm); stroke-width: 1.5; }
+.dg .ln-dash { stroke-dasharray: 4 4; }
+.dg .box { fill: var(--card); stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.dg .box-ink { fill: var(--ink); stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.dg .dot { fill: var(--ink); }
+.dg .dot-hollow { fill: var(--paper); stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.dg .dot-v { fill: var(--verm); }
+.dg .fill-card { fill: var(--card); }
+.dg .fill-ink { fill: var(--ink); }
+.dg .arrow-head { fill: var(--ink); }
+.dg .arrow-head-v { fill: var(--verm); }
+.dg .lbl { font: 500 11px/1 var(--mono); letter-spacing: 0.12em; fill: var(--ink); text-transform: uppercase; }
+.dg .lbl-v { fill: var(--verm-text); }
+.dg .lbl-m { fill: var(--muted); }
+.dg .lbl-paper { fill: var(--paper); }
+.dg .cap { font: italic 400 18px/1 var(--serif); fill: var(--ink); }

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Yuma Consensus · Bittensor Quiz</title>
+  <meta name="description" content="Yuma Consensus is the rulebook that turns many validators' opinions into one fair payout. It rewards agreement and stops any single validator from tipping the scales.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/diagram.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+<meta name="twitter:card" content="summary" data-aeo="1">
+<meta name="twitter:title" content="Yuma Consensus · Bittensor Quiz" data-aeo="1"><meta property="og:title" content="Yuma Consensus · Bittensor Quiz" data-tao1-meta>
+<meta property="og:description" content="Yuma Consensus is the rulebook that turns many validators" data-tao1-meta>
+<meta property="og:type" content="website" data-tao1-meta>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="Bittensor Quiz, home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8.25" fill="none" stroke="#151515" stroke-width="1.5"/><path d="M16.8 16.8 21.5 21.5" fill="none" stroke="#151515" stroke-width="1.5" stroke-linecap="round"/><circle cx="11" cy="11" r="2.2" fill="#D9481C"/></svg>
+      <span>Bittensor Quiz</span>
+    </a>
+    <div class="topbar-exit">
+      <span class="mono">CONCEPT 05 OF 08</span>
+      <a class="text-link" href="index.html#concepts">All concepts</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="concept-main">
+  <div class="wrap">
+    <article class="article">
+      <p class="mono eyebrow-c">CONCEPT 05 · AGREEMENT</p>
+      <h1>Yuma Consensus</h1>
+      <p class="standfirst">Yuma Consensus is the rulebook that turns many validators' opinions into one fair payout. It rewards agreement and stops any single validator from tipping the scales.</p>
+      <h2>When it runs</h2>
+      <p>At the end of every tempo, the chain takes all the validators' weights for that subnet and resolves them into each participant's share of the emissions.</p>
+      <h2>Step 1: weigh the judges</h2>
+      <p>Each validator's weights count in proportion to its stake weight. Weights from validators without a permit, or from inactive validators, are left out.</p>
+      <h2>Step 2: find the consensus</h2>
+      <p>For each miner, the chain finds the stake-weighted median: the highest score that, by default, about half of the active stake supports.</p>
+      <h2>Step 3: clip the outliers</h2>
+      <p>Any weight above that consensus level is cut down to it. A validator that scores one miner far higher than everyone else gains that miner nothing.</p>
+      <figure class="fig"><svg class="dg" viewBox="0 0 720 320" role="img" aria-label="Five validators' scores for one miner as bars; the tallest bar is clipped down to the stake-weighted consensus line.">
+<path class="ln" d="M40 280 H680"/>
+<rect class="box" x="40" y="180" width="50" height="100"/>
+<rect class="box" x="110" y="170" width="70" height="110"/>
+<rect class="box" x="200" y="190" width="40" height="90"/>
+<rect class="box" x="260" y="160" width="90" height="120"/>
+<rect x="260" y="40" width="90" height="120" fill="none" stroke="#151515" stroke-width="1" stroke-dasharray="4 4"/>
+<rect class="box" x="370" y="175" width="50" height="105"/>
+<path class="ln-v" d="M30 160 H440" fill="none"/>
+<text class="lbl" x="470" y="152">CONSENSUS</text>
+<text class="lbl" x="470" y="168">(STAKE-WEIGHTED MEDIAN)</text>
+<text class="lbl" x="366" y="96">CLIPPED</text>
+<text class="lbl" x="65" y="302" text-anchor="middle">V1</text>
+<text class="lbl" x="145" y="302" text-anchor="middle">V2</text>
+<text class="lbl" x="220" y="302" text-anchor="middle">V3</text>
+<text class="lbl" x="305" y="302" text-anchor="middle">V4</text>
+<text class="lbl" x="395" y="302" text-anchor="middle">V5</text>
+</svg><figcaption>Scores above what most of the stake supports don't count.</figcaption></figure>
+      <h2>Step 4: pay out</h2>
+      <p>Each miner's clipped scores, weighted by stake, become its incentive: its share of the miner emissions. Validators earn dividends from their bonds with the miners they scored. If no valid weights exist at all, emission falls back to stake proportions, so the subnet still pays its stakers.</p>
+      <h2>Newer variants</h2>
+      <p>Subnet owners can switch on newer options, such as Yuma3 and liquid alpha, that change how bonds are calculated. The core idea stays the same: stake-weighted agreement, with outliers clipped.</p>
+      <section class="key-box" aria-label="Key facts">
+        <p class="mono">Key facts</p>
+        <ul><li>Runs once per tempo</li><li>Consensus = stake-weighted median</li><li>Weights above consensus are clipped</li><li>No valid weights: pays by stake</li></ul>
+      </section>
+      <section class="test-box" aria-label="Test yourself">
+        <div>
+          <p class="mono">Test yourself</p>
+          <p>Module 03: Alpha &amp; Yuma Consensus</p>
+        </div>
+        <a class="btn btn-primary" href="module-3.html">Start module</a>
+      </section>
+      <p class="source">Source: <a href="https://www.bittensor.com/docs/concepts/emissions">https://www.bittensor.com/docs/concepts/emissions</a></p>
+    <nav class="pager" aria-label="Concept pages">
+      <a class="prev" href="learn-validators.html"><span class="mono"><span aria-hidden="true">←</span> Previous</span><span class="pager-title">Validators</span></a>
+      <a class="next" href="learn-alpha.html"><span class="mono">Next <span aria-hidden="true">→</span></span><span class="pager-title">Alpha</span></a>
+    </nav>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" aria-label="Bittensor Quiz, home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8.25" fill="none" stroke="#151515" stroke-width="1.5"/><path d="M16.8 16.8 21.5 21.5" fill="none" stroke="#151515" stroke-width="1.5" stroke-linecap="round"/><circle cx="11" cy="11" r="2.2" fill="#D9481C"/></svg>
+          <span>Bittensor Quiz</span>
+        </a>
+        <p>A plain-language tour of subnets, validators, staking and keys, in eight cards and four quiz modules.</p>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <p class="mono foot-head">Explore</p>
+        <ul>
+          <li><a href="index.html#concepts">Concepts</a></li>
+          <li><a href="index.html#how">How it fits</a></li>
+          <li><a href="index.html#quiz">Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p class="small">Facts checked against the official Bittensor documentation, December 2026. For learning only, not financial advice.</p>
+      <div class="x-row">
+        <a class="btn btn-secondary btn-small" href="https://x.com/mizzyonchain" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5 L13.5 13.5 M13.5 2.5 L2.5 13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Follow the builder on X</a>
+        <span class="mono">Built by @mizzyonchain</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script data-tao1-errtext>/* kitforms/errtext.js (kits3 11-19, harness4 01:06: a built site's sign-up showed '[object Object]' in red after a 503). Whatever code printed it (a kit, or a page the writer wrote that puts an error OBJECT into the page), a visitor never reads '[object Object]': it becomes one plain sentence. Text nodes + alert() only; nothing else is touched. */
+(function () {
+  var G = 'Could not complete that. Please try again.', R = /\[object Object\]/g
+  function fixNode (n) { if (n.nodeType === 3) { if (n.data.indexOf('[object Object]') > -1) n.data = n.data.replace(R, G) } else if (n.nodeType === 1 && !/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.tagName)) { for (var c = n.firstChild; c; c = c.nextSibling) fixNode(c) } }
+  var al = window.alert; window.alert = function (m) { return al.call(this, typeof m === 'string' ? m.replace(R, G) : m) }
+  function start () { fixNode(document.body); new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) { var m = ms[i]; if (m.type === 'characterData') fixNode(m.target); else for (var j = 0; j < m.addedNodes.length; j++) fixNode(m.addedNodes[j]) } }).observe(document.body, { childList: true, characterData: true, subtree: true }) }
+  if (document.body) start(); else document.addEventListener('DOMContentLoaded', start)
+})()</script>
+</body>
+</html>

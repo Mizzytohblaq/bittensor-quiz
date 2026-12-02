@@ -1,0 +1,28 @@
+/* kitguard: generated from this page's own css; do not edit */
+.foot-grid > * { min-width: 0; }
+.foot-links ul > * { min-width: 0; }
+.foot-bottom > * { min-width: 0; }
+.cards > * { min-width: 0; }
+.flip-inner > * { min-width: 0; }
+.hero-grid > * { min-width: 0; }
+.stats > * { min-width: 0; }
+.flow > * { min-width: 0; }
+.mod-grid > * { min-width: 0; }
+.seg > * { min-width: 0; }
+.options > * { min-width: 0; }
+.opt > * { min-width: 0; }
+.result-top > * { min-width: 0; }
+.review li > * { min-width: 0; }
+.article ul.bul > * { min-width: 0; }
+.key-box ul > * { min-width: 0; }
+.pager > * { min-width: 0; }
+@media (max-width: 720px) {
+  .foot-grid { grid-template-columns: 1fr !important; }
+  .pager { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 560px) {
+  .stats { grid-template-columns: 1fr 1fr !important; }
+}
+@media (max-width: 900px) {
+  .flow { grid-template-columns: minmax(0, 1fr) !important; }
+}
