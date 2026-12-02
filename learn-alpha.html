@@ -43,18 +43,18 @@
       <p class="standfirst">Since the Dynamic TAO upgrade in February 2025, every subnet has its own token, called alpha. Alpha is how stake is held inside a subnet, and how the market signals what each subnet is worth.</p>
       <h2>A pool for every subnet</h2>
       <p>Each subnet has a liquidity pool with TAO on one side and its alpha on the other. The alpha price comes from the ratio between the two reserves. By default this liquidity belongs to the protocol: there are no user liquidity positions unless that feature is switched on for the subnet.</p>
-      <figure class="fig"><svg class="dg" viewBox="0 0 720 300" role="img" aria-label="A subnet pool with a TAO reserve and an alpha reserve; staking swaps TAO in for alpha out, and unstaking reverses it.">
+      <figure class="fig"><svg class="dg" viewBox="0 0 720 330" role="img" aria-label="A subnet pool with a TAO reserve and an alpha reserve; staking swaps TAO in for alpha out, and unstaking reverses it.">
 <rect class="box" x="200" y="80" width="150" height="160"/>
 <rect class="box" x="370" y="80" width="150" height="160"/>
-<text class="lbl" x="275" y="268" text-anchor="middle">TAO RESERVE</text>
-<text class="lbl" x="445" y="268" text-anchor="middle">ALPHA RESERVE</text>
+<text class="lbl" x="275" y="104" text-anchor="middle">TAO RESERVE</text>
+<text class="lbl" x="445" y="104" text-anchor="middle">ALPHA RESERVE</text>
 <path class="ln" d="M200 60 H520" style="stroke-width:1"/>
 <path class="arrow-head" d="M520 56 L528 60 L520 64 Z"/>
 <path class="ln" d="M200 252 H520" style="stroke-width:1"/>
 <path class="arrow-head" d="M200 248 L192 252 L200 256 Z"/>
 <text class="lbl" x="360" y="48" text-anchor="middle">STAKE: TAO IN, ALPHA OUT</text>
-<text class="lbl" x="360" y="284" text-anchor="middle">UNSTAKE: ALPHA IN, TAO OUT</text>
-<text class="lbl-m lbl" x="360" y="156" text-anchor="middle">PRICE ≈ TAO RESERVE ÷ ALPHA RESERVE (SIMPLIFIED)</text>
+<text class="lbl" x="360" y="272" text-anchor="middle">UNSTAKE: ALPHA IN, TAO OUT</text>
+<text class="lbl-m lbl" x="360" y="312" text-anchor="middle">PRICE ≈ TAO RESERVE ÷ ALPHA RESERVE (SIMPLIFIED)</text>
 </svg><figcaption>Staking and unstaking are swaps with the subnet's pool.</figcaption></figure>
       <h2>Staking is swapping</h2>
       <p>When you stake TAO into a subnet, the pool swaps it for that subnet's alpha at the current price, and unstaking swaps it back. Swaps can include fees and slippage, so it's worth checking a quote first. Because your stake is held as alpha, its value in TAO rises and falls with the alpha price.</p>
