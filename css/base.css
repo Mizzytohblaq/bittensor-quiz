@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light;
   --paper: #F3EFE6;
   --card: #FBF9F4;
   --ink: #151515;
@@ -13,6 +14,22 @@
   --wrap: 1200px;
   --gutter: 24px;
   --section-gap: 120px;
+  --diagram-ink: var(--ink);
+  --on-ink: var(--paper);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #141311;
+  --card: #1D1B18;
+  --ink: #F3EFE6;
+  --muted: #A8A397;
+  --hair: #3A3630;
+  --verm: #E4572A;
+  --green: #4CC38A;
+  --red: #EF6B61;
+  --diagram-ink: #F3EFE6;
+  --on-ink: #141311;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -191,6 +208,7 @@ img, svg { display: block; max-width: 100%; }
 .btn:active { transform: none; box-shadow: none; }
 .btn:disabled { cursor: default; transform: none; box-shadow: none; }
 .btn-primary { background: var(--ink); color: var(--paper); }
+html[data-theme="dark"] .btn-primary { color: var(--on-ink); }
 .btn-secondary { background: transparent; color: var(--ink); }
 .btn-small { min-height: 36px; padding: 0 14px; font-size: 14px; }
 
@@ -340,3 +358,25 @@ img, svg { display: block; max-width: 100%; }
   *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
   .js [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* Theme toggle */
+.theme-toggle { display: none; }
+@media (max-width: 420px) {
+  .bar-right { gap: 12px; margin-left: 12px; }
+  .topbar-exit { gap: 12px; }
+}
+@media (max-width: 560px) {
+  .topbar-exit .mono { display: none; }
+}
+@media (max-width: 340px) {
+  .progress-count { display: none; }
+}
+.topbar-exit .mono, .topbar-exit a { white-space: nowrap; }
+
+.js .theme-toggle { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; flex: none; }
+.theme-toggle:hover { background: var(--card); }
+.theme-toggle:focus-visible { outline: 2px solid var(--verm); outline-offset: 2px; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }

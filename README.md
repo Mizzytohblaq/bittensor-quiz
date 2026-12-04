@@ -18,6 +18,7 @@ Features:
 - Anonymous: no sign-up, no accounts. Progress is saved in the visitor's browser and resumes after a refresh.
 - Instant feedback with a "Why" explanation after every answer.
 - A 1200×675 PNG score card to download and share, plus "Copy my score".
+- Light and dark themes: a sun/moon button in the header. The first visit follows the device setting, then the visitor's choice is remembered. Score cards always download in the light design.
 - Responsive from 360px wide; keyboard friendly (1-4 or A-D to answer).
 
 ## Modules

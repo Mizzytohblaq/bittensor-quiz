@@ -1,4 +1,7 @@
 /* Eight flip cards */
+:root { --back-muted: #D9D3C7; --back-link: #F07A52; }
+html[data-theme="dark"] { --back-muted: #5C5A55; --back-link: #9E3211; }
+
 .cards {
   display: grid;
   gap: 24px;
@@ -80,13 +83,13 @@
   padding-left: 14px;
   border-left: 1px solid var(--verm);
 }
-.key-fact { margin-top: 20px; color: #D9D3C7; font-size: 12px; }
+.key-fact { margin-top: 20px; color: var(--back-muted); font-size: 12px; }
 .back-foot { margin-top: auto; padding-top: 20px; padding-right: 32px; }
 .learn-link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--verm-dark);
+  color: var(--back-link);
   text-decoration: none;
   text-underline-offset: 6px;
 }

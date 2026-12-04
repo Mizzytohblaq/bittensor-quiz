@@ -1,6 +1,6 @@
 /* Shared line-drawing styles for every inline SVG on the site */
 .dg { width: 100%; height: auto; overflow: visible; }
-.dg .ln { fill: none; stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.dg .ln { fill: none; stroke: var(--diagram-ink); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
 .dg .ln-thick { stroke-width: 1.5; }
 .dg .ln-v { stroke: var(--verm); stroke-width: 1.5; }
 .dg .ln-dash { stroke-dasharray: 4 4; }
@@ -17,4 +17,8 @@
 .dg .lbl-v { fill: var(--verm-text); }
 .dg .lbl-m { fill: var(--muted); }
 .dg .lbl-paper { fill: var(--paper); }
+html[data-theme="dark"] .dg .lbl-paper,
+html[data-theme="dark"] .dg .box-ink .lbl,
+html[data-theme="dark"] .dg .box-ink .lbl-m,
+html[data-theme="dark"] .dg .box-ink .lbl-v { fill: var(--on-ink); }
 .dg .cap { font: italic 400 18px/1 var(--serif); fill: var(--ink); }
