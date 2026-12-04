@@ -240,12 +240,32 @@
     ctx.lineWidth = 1;
     ctx.strokeRect(24.5, 24.5, 1151, 626);
 
+    // large faded TAO watermark centred on the card, behind everything else
+    ctx.font = 'italic 400 760px "Instrument Serif", serif';
+    var wm = ctx.measureText('τ');
+    var wmX = 600;
+    var wmBaseline = 337 + (wm.actualBoundingBoxAscent - wm.actualBoundingBoxDescent) / 2;
+    ctx.globalAlpha = 0.05;
+    ctx.fillStyle = '#151515';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText('τ', wmX, wmBaseline);
+    ctx.globalAlpha = 1;
+    ctx.textAlign = 'left';
+
     // logo mark
     ctx.lineWidth = 1.5;
     ctx.beginPath(); ctx.arc(74, 74, 14, 0, Math.PI * 2); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(84, 84); ctx.lineTo(93, 93); ctx.stroke();
-    ctx.fillStyle = '#D9481C';
-    ctx.beginPath(); ctx.arc(74, 74, 4, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#D9481C';
+    ctx.lineWidth = 2.5;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    ctx.beginPath();
+    ctx.moveTo(67.5, 69.6); ctx.lineTo(80.5, 69.6);
+    ctx.moveTo(74.7, 69.6); ctx.lineTo(74.7, 77.7);
+    ctx.quadraticCurveTo(74.7, 80.1, 77.2, 79.6);
+    ctx.stroke();
 
     ctx.fillStyle = '#151515';
     ctx.textBaseline = 'alphabetic';
@@ -282,24 +302,6 @@
     ctx.fillStyle = '#151515';
     ctx.font = 'italic 400 44px "Instrument Serif", serif';
     ctx.fillText(rank, 64, 550);
-
-    // faded TAO watermark in the empty middle, drawn before the drawing so it sits behind it
-    ctx.font = 'italic 400 480px "Instrument Serif", serif';
-    var wm = ctx.measureText('τ');
-    var wmLeft = wm.actualBoundingBoxLeft, wmRight = wm.actualBoundingBoxRight;
-    var wmAscent = wm.actualBoundingBoxAscent, wmDescent = wm.actualBoundingBoxDescent;
-    var wmMinX = 64 + ctx.measureText(scoreText).width + 40;
-    var wmMaxX = 780;
-    var wmX = 660;
-    if (wmX - wmLeft < wmMinX) wmX = wmMinX + wmLeft;
-    if (wmX + wmRight > wmMaxX) wmX = wmMaxX - wmRight;
-    ctx.globalAlpha = 0.06;
-    ctx.fillStyle = '#151515';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'alphabetic';
-    ctx.fillText('τ', wmX, 560);
-    ctx.globalAlpha = 1;
-    ctx.textAlign = 'left';
 
     // chain and subnets drawing in the right third
     ctx.strokeStyle = '#151515';
