@@ -261,7 +261,7 @@
 
     ctx.fillStyle = '#151515';
     ctx.font = '400 96px "Instrument Serif", serif';
-    fitText(ctx, mod.title, 64, 320, 740, 96);
+    fitText(ctx, mod.title, 64, 320, 690, 96);
 
     // ring to the left of the score, vertically centred on its digits
     var ringR = 60, cx = 64 + ringR, cy = 420;
@@ -283,17 +283,45 @@
     ctx.font = 'italic 400 44px "Instrument Serif", serif';
     ctx.fillText(rank, 64, 550);
 
+    // faded TAO watermark in the empty middle, drawn before the drawing so it sits behind it
+    ctx.font = 'italic 400 480px "Instrument Serif", serif';
+    var wm = ctx.measureText('τ');
+    var wmLeft = wm.actualBoundingBoxLeft, wmRight = wm.actualBoundingBoxRight;
+    var wmAscent = wm.actualBoundingBoxAscent, wmDescent = wm.actualBoundingBoxDescent;
+    var wmMinX = 64 + ctx.measureText(scoreText).width + 40;
+    var wmMaxX = 780;
+    var wmX = 660;
+    if (wmX - wmLeft < wmMinX) wmX = wmMinX + wmLeft;
+    if (wmX + wmRight > wmMaxX) wmX = wmMaxX - wmRight;
+    ctx.globalAlpha = 0.06;
+    ctx.fillStyle = '#151515';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText('τ', wmX, 560);
+    ctx.globalAlpha = 1;
+    ctx.textAlign = 'left';
+
     // chain and subnets drawing in the right third
     ctx.strokeStyle = '#151515';
     ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(800, 250); ctx.lineTo(1120, 250); ctx.stroke();
-    [860, 980].forEach(function (x) {
-      ctx.beginPath(); ctx.moveTo(x, 250); ctx.lineTo(x, 330); ctx.stroke();
-      ctx.beginPath(); ctx.arc(x, 370, 30, 0, Math.PI * 2); ctx.stroke();
-      ctx.beginPath(); ctx.arc(x, 370, 3, 0, Math.PI * 2); ctx.fillStyle = '#D9481C'; ctx.fill();
+    [846, 968, 1090].forEach(function (x) {
+      ctx.strokeStyle = '#151515';
+      ctx.lineWidth = 1;
+      // chain down to the subnet circle
+      ctx.beginPath(); ctx.moveTo(x, 250); ctx.lineTo(x, 332); ctx.stroke();
+      ctx.beginPath(); ctx.arc(x, 360, 28, 0, Math.PI * 2); ctx.stroke();
+      // vermilion centre dot
+      ctx.beginPath(); ctx.arc(x, 360, 3, 0, Math.PI * 2); ctx.fillStyle = '#D9481C'; ctx.fill();
+      // ink dot where the line meets the chain
+      ctx.beginPath(); ctx.arc(x, 250, 3, 0, Math.PI * 2); ctx.fillStyle = '#151515'; ctx.fill();
+      // miners / validators hanging off the circle; lines start on the circle edge
+      var dx = 22, dy = 90, len = Math.sqrt(dx * dx + dy * dy);
+      ctx.beginPath(); ctx.moveTo(x - dx * 28 / len, 360 + dy * 28 / len); ctx.lineTo(x - 22 + dx * 7 / len, 450 - dy * 7 / len); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x + dx * 28 / len, 360 + dy * 28 / len); ctx.lineTo(x + 22 - dx * 7 / len, 450 - dy * 7 / len); ctx.stroke();
+      ctx.beginPath(); ctx.arc(x - 22, 450, 7, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(x + 22, 450, 7, 0, Math.PI * 2); ctx.fillStyle = '#151515'; ctx.fill();
     });
-    ctx.beginPath(); ctx.arc(860, 250, 3, 0, Math.PI * 2); ctx.fillStyle = '#151515'; ctx.fill();
-    ctx.beginPath(); ctx.arc(980, 250, 3, 0, Math.PI * 2); ctx.fill();
 
     ctx.font = '500 16px "IBM Plex Mono", monospace';
     ctx.fillStyle = '#151515';
